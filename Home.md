@@ -17,3 +17,10 @@ TaskList — учебный проект локального веб-прило�
 - Wiki: https://github.com/Valdemar25/project/wiki
 
 По результатам экспертных оценок выбран TaskList.
+
+## ЛР № 4 — содержание и декомпозиция
+
+- [Requirements](Requirements) — функциональные требования, 9 функций и 14 сценариев.
+- [Non-functional-requirements](Non-functional-requirements) — измеримые ограничения.
+- [Architecture](Architecture) — компонентная HLD-диаграмма.
+- [WBS](WBS) — дерево работ, приоритеты и ссылки на Issues.
