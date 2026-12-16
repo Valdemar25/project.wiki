@@ -9,9 +9,9 @@ TaskList — учебный проект локального веб-прило�
 - [Stakeholders](Stakeholders) — заинтересованные стороны.
 
 ## Участники
-- Автор и менеджер: [ФИО автора].
-- Эксперты: [автор], [эксперт 2], [эксперт 3].
-- Репозиторий: https://github.com/USERNAME/project
-- Wiki: https://github.com/USERNAME/project/wiki
+- Автор и менеджер: Мерекин Владимир Ильич.
+- Эксперты: Мерекин В.И., Ишмухаметов А.В., Дорофеев А.С.
+- Репозиторий: https://github.com/Valdemar25/project
+- Wiki: https://github.com/Valdemar25/project/wiki
 
-Выбор TaskList предварительный до получения экспертных оценок.
+По результатам экспертных оценок выбран TaskList.
