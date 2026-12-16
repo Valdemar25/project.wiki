@@ -24,3 +24,5 @@ TaskList — учебный проект локального веб-прило�
 - [Non-functional-requirements](Non-functional-requirements) — измеримые ограничения.
 - [Architecture](Architecture) — компонентная HLD-диаграмма.
 - [WBS](WBS) — дерево работ, приоритеты и ссылки на Issues.
+
+- [Оценка трудоёмкости и календарное планирование (ЛР № 5)](Estimation)
