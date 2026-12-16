@@ -7,6 +7,8 @@ TaskList — учебный проект локального веб-прило�
 - [Evaluation](Evaluation) — экспертная оценка.
 - [Concept](Concept) — концепция, устав и экономика.
 - [Stakeholders](Stakeholders) — заинтересованные стороны.
+- [Team](Team) — команда, роли, RACI и должностные инструкции.
+- [Development](Development) — процесс разработки, Definition of Done, Kanban и автоматизация.
 
 ## Участники
 - Автор и менеджер: Мерекин Владимир Ильич.
